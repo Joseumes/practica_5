@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+.navbar {
+  background: linear-gradient(90deg, rgba(59,130,246,0.95), rgba(139,92,246,0.95));
+  color: #fff;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 6px 20px rgba(15,23,42,0.12);
+}
+ul li {
+  background: rgba(255, 255, 255, 0.144);
+  padding: 12px;
+  border-radius: 8px;
+  list-style: none;
+}
